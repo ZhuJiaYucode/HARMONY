@@ -1,0 +1,8 @@
+{
+  "paper": "HARMONY (7).pdf",
+  "sha256": "241d81ae7718ef1f694598226f3b7f121de6c7f013e2ae0196ec53a3600646eb",
+  "pages": 44,
+  "mainline": "pure diffusion e+h(v)",
+  "extension": "CLIP controls and mixed evidence v23",
+  "status": "main formula and table checked; full end-to-end reproduction pending"
+}

@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "seed": 42,
+      "branch": "mixed",
+      "arm": "unstressed",
+      "forward_error": 1.3530649347615054e-06,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "17fcd409144fc8d458ec91c70c23516cd8833692350807d5bc6558713060bfd6",
+      "moment_sha": "b4e7559af9f927047dc05bcbe09caf90193ab4837ba33b1f073c28502447a839",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "5386a0291a0d5d16517de78bf7e02ce5e8e1a230dda58f484d4bb606090c4b5b"
+    },
+    {
+      "seed": 42,
+      "branch": "mixed",
+      "arm": "surrogate",
+      "forward_error": 4.4891570238903e-07,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "1fcc9487d506b1d8454305061ee4ac848c7c79b04333dd6701d3a0f77ef4de6d",
+      "moment_sha": "b4e7559af9f927047dc05bcbe09caf90193ab4837ba33b1f073c28502447a839",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "5386a0291a0d5d16517de78bf7e02ce5e8e1a230dda58f484d4bb606090c4b5b"
+    },
+    {
+      "seed": 42,
+      "branch": "clip",
+      "arm": "unstressed",
+      "forward_error": 1.4082555814809439e-06,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "9ebe6329744aa3012bfcef3d3f17aee479b52523da2162820f1a867e49d02bcd",
+      "moment_sha": "8aeaf7da0af29ccb9062ff369ee31a09a7679f5e759d7f37a503a7a38b27a920",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "5386a0291a0d5d16517de78bf7e02ce5e8e1a230dda58f484d4bb606090c4b5b"
+    },
+    {
+      "seed": 42,
+      "branch": "clip",
+      "arm": "surrogate",
+      "forward_error": 4.922669916140876e-07,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "0cef9f70102c249a76ee26225e8d543c78d89416ec466516c681f039119d2f6c",
+      "moment_sha": "8aeaf7da0af29ccb9062ff369ee31a09a7679f5e759d7f37a503a7a38b27a920",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "5386a0291a0d5d16517de78bf7e02ce5e8e1a230dda58f484d4bb606090c4b5b"
+    },
+    {
+      "seed": 2027,
+      "branch": "mixed",
+      "arm": "unstressed",
+      "forward_error": 1.6210647828529545e-06,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "8d408d4ed8e6ab726b2f48d3f51fa016fe1022c6ea35bb93e5aad737fea0a1aa",
+      "moment_sha": "6886fba757f8b58344aa46045f5944300149492200a891302b2e0be2b4b952dd",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "e8d99286e6b9fe045893633dabc153facf1bd66cd8cd4114c356c4fb828d10c1"
+    },
+    {
+      "seed": 2027,
+      "branch": "mixed",
+      "arm": "surrogate",
+      "forward_error": 4.088771001775626e-07,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "bf9cca17879bcb5af1dda0b2990908307b0f1b80778541f55324f08e0df4c10a",
+      "moment_sha": "6886fba757f8b58344aa46045f5944300149492200a891302b2e0be2b4b952dd",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "e8d99286e6b9fe045893633dabc153facf1bd66cd8cd4114c356c4fb828d10c1"
+    },
+    {
+      "seed": 2027,
+      "branch": "clip",
+      "arm": "unstressed",
+      "forward_error": 1.4608357421508344e-06,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "3a7d8becc4cb02cd1a81251e9c998ba46386b183e0e43262e64fab1d0980eba3",
+      "moment_sha": "7ac0b8aadf5f7162477ddbb4bc9ee4f67912072abf3fbff05fca7a1a4a7b5436",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "e8d99286e6b9fe045893633dabc153facf1bd66cd8cd4114c356c4fb828d10c1"
+    },
+    {
+      "seed": 2027,
+      "branch": "clip",
+      "arm": "surrogate",
+      "forward_error": 4.72866927836435e-07,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "7303d2a7c658d04fe6b0201482932d89b7ab733dd37e74a491c16783f7e1a923",
+      "moment_sha": "7ac0b8aadf5f7162477ddbb4bc9ee4f67912072abf3fbff05fca7a1a4a7b5436",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "e8d99286e6b9fe045893633dabc153facf1bd66cd8cd4114c356c4fb828d10c1"
+    },
+    {
+      "seed": 3407,
+      "branch": "mixed",
+      "arm": "unstressed",
+      "forward_error": 1.4480645305070539e-06,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "c4e13e240df1fc68162eb4e120a1dbbcaa697f71702a9cacf27189d1d621f891",
+      "moment_sha": "31139add16aa0fefed8be29066aeedb938892197ba21cf064486e1fdb13e6ab2",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "9f71c0ac2b15c790aea2df09885978431d444c109d38184edb0548dd34a54f1a"
+    },
+    {
+      "seed": 3407,
+      "branch": "mixed",
+      "arm": "surrogate",
+      "forward_error": 5.290570257443505e-07,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "5def88363dcaecd26840edd0da69365d3b94a28d4a8517963c15a13c1eadaa74",
+      "moment_sha": "31139add16aa0fefed8be29066aeedb938892197ba21cf064486e1fdb13e6ab2",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "9f71c0ac2b15c790aea2df09885978431d444c109d38184edb0548dd34a54f1a"
+    },
+    {
+      "seed": 3407,
+      "branch": "clip",
+      "arm": "unstressed",
+      "forward_error": 1.5561950155174031e-06,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "aa489f5f179f5157b859213ae5a486aada777a00e9c0c9a78dfa782b29ce5dbf",
+      "moment_sha": "8a7beefd258bf86eb202bb13f0cc6946b0897903dab3df1b2844dc7f7030e417",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "9f71c0ac2b15c790aea2df09885978431d444c109d38184edb0548dd34a54f1a"
+    },
+    {
+      "seed": 3407,
+      "branch": "clip",
+      "arm": "surrogate",
+      "forward_error": 5.678943604259246e-07,
+      "Evidence_AP_error": 0.0,
+      "head_sha": "fbc17ffac55fa0a34806c2effcb1568ac79d0e0fe8b1427d258287193e4d57aa",
+      "moment_sha": "8a7beefd258bf86eb202bb13f0cc6946b0897903dab3df1b2844dc7f7030e417",
+      "normalization_identical_to_v22": true,
+      "formal_input": "original ASL only",
+      "prediction_sha": "9f71c0ac2b15c790aea2df09885978431d444c109d38184edb0548dd34a54f1a"
+    }
+  ],
+  "raw_Evidence_fixed_and_AP_preserved": true,
+  "no_proxy_in_formal_forward": true,
+  "source_sha": "d73e239a400fab10bd4ad4109a240b1b8b3f95705821abb7988aa808c428622b"
+}

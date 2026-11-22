@@ -1,0 +1,16 @@
+torch
+torchvision
+numpy
+scikit-learn
+pyyaml
+tqdm
+pillow
+matplotlib
+diffusers
+transformers
+accelerate
+safetensors
+scipy
+threadpoolctl
+ftfy
+regex
