@@ -1,0 +1,147 @@
+{
+  "rows": [
+    {
+      "dataset": "VOC-LT",
+      "metric": "mAP",
+      "visual_seeds": [
+        77.88102846126108,
+        77.60983787835504,
+        76.9805788592576
+      ],
+      "HARMONY_seeds": [
+        87.5889911493889,
+        87.80177767343014,
+        88.12007102815457
+      ],
+      "visual_mean": 77.4904817329579,
+      "HARMONY_mean": 87.83694661699121,
+      "gain_pp": 10.346464884033296,
+      "t": 24.61055588143409,
+      "df": 2,
+      "p_raw": 0.0016469606487880374,
+      "p_Holm_six": 0.003293921297576075,
+      "p_Holm_original_four": 0.003293921297576075
+    },
+    {
+      "dataset": "VOC-LT",
+      "metric": "Tail AP",
+      "visual_seeds": [
+        77.99331684929402,
+        77.91285854404943,
+        75.32146208982967
+      ],
+      "HARMONY_seeds": [
+        94.26558807041991,
+        94.24273782305221,
+        93.81863602905742
+      ],
+      "visual_mean": 77.0758791610577,
+      "HARMONY_mean": 94.10898730750985,
+      "gain_pp": 17.03310814645214,
+      "t": 23.262225832983734,
+      "df": 2,
+      "p_raw": 0.0018428740195443772,
+      "p_Holm_six": 0.003293921297576075,
+      "p_Holm_original_four": 0.003293921297576075
+    },
+    {
+      "dataset": "COCO-LT",
+      "metric": "mAP",
+      "visual_seeds": [
+        54.137362047954866,
+        54.66723200967708,
+        55.111908762401164
+      ],
+      "HARMONY_seeds": [
+        64.74609581336145,
+        64.90262376312188,
+        65.40940601236
+      ],
+      "visual_mean": 54.63883427334437,
+      "HARMONY_mean": 65.0193751962811,
+      "gain_pp": 10.380540922936738,
+      "t": 89.87761686641507,
+      "df": 2,
+      "p_raw": 0.00012377025000704885,
+      "p_Holm_six": 0.0004950810000281954,
+      "p_Holm_original_four": 0.0004950810000281954
+    },
+    {
+      "dataset": "COCO-LT",
+      "metric": "Tail AP",
+      "visual_seeds": [
+        50.74429936699438,
+        51.3211560967462,
+        50.600557538704585
+      ],
+      "HARMONY_seeds": [
+        66.28185349257414,
+        66.25250235756643,
+        66.66284255151531
+      ],
+      "visual_mean": 50.88867100081506,
+      "HARMONY_mean": 66.3990661338853,
+      "gain_pp": 15.510395133070238,
+      "t": 47.4677928133576,
+      "df": 2,
+      "p_raw": 0.00044351970710343046,
+      "p_Holm_six": 0.0013305591213102915,
+      "p_Holm_original_four": 0.0013305591213102915
+    },
+    {
+      "dataset": "NUS",
+      "metric": "mAP",
+      "visual_seeds": [
+        54.74078714900345,
+        54.74078714900345,
+        54.74078714900345
+      ],
+      "HARMONY_seeds": [
+        61.10195155921835,
+        61.11479498957045,
+        61.10623672676901
+      ],
+      "visual_mean": 54.74078714900346,
+      "HARMONY_mean": 61.107661091852606,
+      "gain_pp": 6.366873942849151,
+      "t": 1686.428134678428,
+      "df": 2,
+      "p_raw": 3.516123275747224e-07,
+      "p_Holm_six": 2.1096739654483343e-06,
+      "p_Holm_NUS_two": 7.032246551494448e-07
+    },
+    {
+      "dataset": "NUS",
+      "metric": "Few AP",
+      "visual_seeds": [
+        46.97301268979137,
+        46.97301268979137,
+        46.97301268979137
+      ],
+      "HARMONY_seeds": [
+        56.06717977060224,
+        56.074029779122085,
+        56.02866602616033
+      ],
+      "visual_mean": 46.97301268979137,
+      "HARMONY_mean": 56.05662519196155,
+      "gain_pp": 9.083612502170183,
+      "t": 643.3725234623674,
+      "df": 2,
+      "p_raw": 2.415869145093071e-06,
+      "p_Holm_six": 1.2079345725465355e-05,
+      "p_Holm_NUS_two": 2.415869145093071e-06
+    }
+  ],
+  "seeds": [
+    42,
+    2027,
+    3407
+  ],
+  "alternative": "two-sided",
+  "unit": "percentage points",
+  "source_result_SHA": "8833a573b241ce4eccafdd7a783517265d797c6041616b26c568225205714961",
+  "NUS_scope": "Conditional on one shared upstream visual seed42 and evidence. Three head fits, not three independent full training pipelines.",
+  "Holm_families": "NUS two alone and joint six shown separately; original-four adjusted p values retained only for original four-test family.",
+  "independent_manual_t_and_student_tail_verified": true
+}

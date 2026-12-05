@@ -38,3 +38,9 @@ Cached head fit: `python scripts/reproduce_cached_head.py --calibration CALIBRAT
 This private research release has not yet been independently reproduced end-to-end on a fresh machine. Repository visibility must be changed to public before unrestricted paper readers can access the URL. No open-source license is asserted for author code pending the author's license choice; upstream notices remain applicable.
 
 CLIP cached-feature probe: `python scripts/fit_clip_probe.py --data clip_features.npz --output runs/clip_probe`. The NPZ schema is in the command help. Use normalized frozen global512 CLIP features with the archived fit/held/test split; this port is not yet certified numerically identical to the historical driver.
+
+## NUS-WIDE-SCENE
+
+The historical NUS experiment now includes exact training/test IDs and three-fold source fitting partitions, visual and three-bank evidence configurations, archived drivers, per-class/per-head-seed results and conditional paired statistics. Final mAP/Few AP are **61.1077/56.0566**. Its three head seeds share one upstream visual/evidence pipeline. NUS uses source-OOF selection and residual multiplier 2, not the VOC/COCO fixed fitting counts or unit multiplier.
+
+See [NUS reproduction and comparison boundaries](docs/nus_reproduction.md). Run `python scripts/reproduce_nus_statistics.py` for CPU-only verification. External images, pretrained models and evidence caches are required for full extraction and are not bundled.

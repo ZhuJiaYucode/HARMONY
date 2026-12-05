@@ -1,0 +1,73 @@
+{
+  "configs\\nus\\baseline_config.json": {
+    "source_SHA256": "e71cb4438a16292c85bf077bad6169fba420d031f597384e2051cc3884a3a44a",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\configs_auxiliary_train.json": {
+    "source_SHA256": "027a34f13a6c8049f1b965b686a08cbe1dd422b13aa15beb36f6a68111e79f3c",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\configs_auxiliary_val.json": {
+    "source_SHA256": "8aff922c10ee4b22b52e21d63cfaed22647cc7f7d196defd38b278e84eb73b33",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\configs_scalar_train.json": {
+    "source_SHA256": "a1d7c936064a0efb9b019a9b82d9ad4c55e57f3381e2c1d2247a4d749977c4dd",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\configs_scalar_val.json": {
+    "source_SHA256": "0d4b15c04f748612257dd644a6cb1d337b9bd05f29a1010e3a0c183d8ebbe187",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\configs_spatial_train.json": {
+    "source_SHA256": "8e68d2227e2010d18c850b0f939018c6d593ef4ee8870c432252e2bf9981f09f",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\configs_spatial_val.json": {
+    "source_SHA256": "b97e4bd7c9aaf4cbd98b3846a8c814e956935ccf14b87546d6f24d840ea3c0ac",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\model_config.json": {
+    "source_SHA256": "e499921887076828dcc822881f5848b2a95dfb1931d66040b045cd0be76d0385",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\protocol.json": {
+    "source_SHA256": "fa244787adc2ef2fbbae193b426210cb4c66cf69eb1a1ee6a806869ae7762725",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "results\\nus\\results.json": {
+    "source_SHA256": "8833a573b241ce4eccafdd7a783517265d797c6041616b26c568225205714961",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\route_recipe.json": {
+    "source_SHA256": "bf005534eca76020833303ca8a02940125d212a06c43e2daee86b13bab300394",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "configs\\nus\\selected.json": {
+    "source_SHA256": "f2b6b412fd48574d2c0ede52892d30875a296b01996f6547e4762f4ab16f6686",
+    "changes": "storage-root placeholders only; numerical values unchanged"
+  },
+  "reference/nus/nus6048_worker.py": {
+    "source_SHA256": "fe10237d5789f046cefbce6118374202659db2ed26cc32e63f3441542971d976",
+    "changes": "none; historical reference only",
+    "published_Git_blob_SHA256": "fe10237d5789f046cefbce6118374202659db2ed26cc32e63f3441542971d976"
+  },
+  "reference/nus/vglt35_head_common.py": {
+    "source_SHA256": "cf34d778fa138725f1a6e72dbd291c935ffa169dc3bd485d60d6b3c6ba809a13",
+    "changes": "line endings and trailing blank-line normalization only; original numerical code retained",
+    "published_Git_blob_SHA256": "f36b9a18141833b800098f00e41bf7af481e42b866645c4e66319aff897139db"
+  },
+  "reference/nus/vglt35_order_preserving.py": {
+    "source_SHA256": "fbf182e388f9b365304949d0360d65e34252e5ccf0b6b7cba1b4b765951d5ead",
+    "changes": "line endings and trailing blank-line normalization only; original numerical code retained",
+    "published_Git_blob_SHA256": "9a0bc9bc9228441f3862b7225570fe41a5acee080d48b47aa642a05e80cf71ad"
+  },
+  "partition_audit": {
+    "train_images": 17463,
+    "test_images": 17463,
+    "fold_fit_images": 11642,
+    "fold_held_images": 5821,
+    "train_test_disjoint": true,
+    "each_training_image_held_once": true
+  }
+}

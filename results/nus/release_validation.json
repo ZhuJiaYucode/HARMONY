@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "CPU numerical reproduction: paired t, independent manual t and Student t tail, Holm two-test values",
+    "17463 unique training and17463 unique test IDs, disjoint",
+    "OOF fold assignments:5821 images held in each of3 folds",
+    "All new JSON parsed and historical Python syntax checked",
+    "No credential literals, token patterns, images or weights in new files"
+  ],
+  "fresh_machine_end_to_end_training_certified": false
+}

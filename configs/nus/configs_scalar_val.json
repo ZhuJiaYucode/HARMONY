@@ -1,0 +1,217 @@
+{
+  "method": "lad_mlc",
+  "seed": 42,
+  "device": "cuda",
+  "output_dir": "runs/nus_scene_harmony_60_48_v1_20261126/scalar_val",
+  "dataset": {
+    "name": "coco_lt",
+    "root": "${NUS_DATA_ROOT}",
+    "train_file": "runs/nus_scene_harmony_60_48_v1_20261126/data/train.json",
+    "val_file": "runs/nus_scene_harmony_60_48_v1_20261126/data/evaluation.json",
+    "test_file": "runs/nus_scene_harmony_60_48_v1_20261126/data/evaluation.json",
+    "class_names": [
+      "airport",
+      "beach",
+      "bridge",
+      "buildings",
+      "castle",
+      "cityscape",
+      "clouds",
+      "frost",
+      "garden",
+      "glacier",
+      "grass",
+      "harbor",
+      "house",
+      "lake",
+      "moon",
+      "mountain",
+      "nighttime",
+      "ocean",
+      "plants",
+      "railroad",
+      "rainbow",
+      "reflection",
+      "road",
+      "sky",
+      "snow",
+      "street",
+      "sunset",
+      "temple",
+      "town",
+      "valley",
+      "water",
+      "waterfall",
+      "window"
+    ],
+    "class_names_file": "runs/nus_scene_harmony_60_48_v1_20261126/data/class_names.json",
+    "class_freq_file": "runs/nus_scene_harmony_60_48_v1_20261126/data/class_freq.json",
+    "class_split_file": "runs/nus_scene_harmony_60_48_v1_20261126/data/class_split.json",
+    "num_classes": 33,
+    "image_size": 224
+  },
+  "model": {
+    "backbone": "resnet50",
+    "pretrained": true,
+    "pretrained_path": "${PROJECT_ROOT}/weights/resnet50.pth",
+    "feature_dim": 256,
+    "num_classes": 33,
+    "label_attention": true
+  },
+  "train_baseline": {
+    "epochs": 36,
+    "batch_size": 8,
+    "lr": 3e-05,
+    "weight_decay": 0.0001,
+    "num_workers": 0,
+    "grad_accum_steps": 2,
+    "amp": true,
+    "loss": "asl",
+    "asl_gamma_pos": 0.0,
+    "asl_gamma_neg": 4.0,
+    "asl_clip": 0.05,
+    "auto_oom_batch": true,
+    "save_best": false,
+    "early_stop_patience": 0,
+    "final_validation_only": true,
+    "min_delta": 0.0002
+  },
+  "cache": {
+    "batch_size": 16,
+    "fp16": true,
+    "splits": [
+      "train",
+      "val"
+    ]
+  },
+  "diffusion_features": {
+    "enabled": true,
+    "backend": "stable_diffusion",
+    "model_id": "runwayml/stable-diffusion-v1-5",
+    "timesteps": [
+      50,
+      250,
+      500
+    ],
+    "layer": "mid_up",
+    "prompt": "",
+    "image_size": 512,
+    "batch_size": 1,
+    "fp16": true,
+    "cache_fp16": true
+  },
+  "lad_head": {
+    "epochs": 80,
+    "batch_size": 128,
+    "lr": 0.0005,
+    "weight_decay": 0.0001,
+    "fusion_dim": 256,
+    "gate_hidden_dim": 256,
+    "lambda_gate": 0.05,
+    "lambda_lt": 1.0,
+    "tail_ratio": 0.33,
+    "class_balanced_beta": 0.999,
+    "loss": "db_loss",
+    "db_neg_scale": 2.0,
+    "db_neg_margin": 0.05,
+    "asl_gamma_pos": 0.0,
+    "asl_gamma_neg": 4.0,
+    "asl_clip": 0.05,
+    "amp": true,
+    "save_best": true,
+    "early_stop_patience": 12,
+    "min_delta": 0.0001
+  },
+  "eval": {
+    "threshold": 0.5,
+    "topk": null,
+    "metric_style": "nc",
+    "save_per_class": true,
+    "save_cp_cr_f1": true
+  },
+  "experiment_guardrails": {
+    "line_name": "NUS-WIDE-SCENE-full-HARMONY",
+    "uses_test_for_selection": false,
+    "no_test_calibration": true,
+    "all_classes_eligible": true
+  },
+  "diffusion_score": {
+    "enabled": true,
+    "model_id": "${SD15_ROOT}",
+    "image_size": 512,
+    "fp16": true,
+    "batch_size": 4,
+    "save_every_batches": 16,
+    "reuse_completed_splits": true,
+    "splits": [
+      "val"
+    ],
+    "timesteps": [
+      80,
+      180,
+      420
+    ],
+    "trajectory_mode": "independent",
+    "condition_noise_mode": "matched",
+    "noise_samples": 1,
+    "prompt_chunk_size": 4,
+    "prompts": [
+      "a natural photograph containing a clearly visible {}"
+    ],
+    "prompt_pairing": "aligned",
+    "empty_prompt": "",
+    "automatic_alias_strategy": "none",
+    "automatic_alias_top_k": 3,
+    "automatic_alias_max_synsets": 1,
+    "automatic_alias_hyponym_depth": 1,
+    "automatic_alias_hypernym_depth": 1,
+    "automatic_alias_candidate_limit": 64,
+    "automatic_alias_similarity_prompt": "a natural photograph of a {}",
+    "wordnet_data_path": "${PROJECT_ROOT}/.server_pkgs/nltk_data",
+    "class_aliases": false,
+    "max_aliases_per_class": 1,
+    "use_hard_negatives": true,
+    "hard_negative_strategy": "sd_text_neighbors",
+    "hard_negative_top_k": 1,
+    "hard_negative_similarity_prompt": "a natural photograph of a {}",
+    "hard_negative_prompts": [
+      "a natural photograph containing a clearly visible {}"
+    ],
+    "hard_negative_prompt_pairing": "aligned",
+    "hard_negative_aliases": false,
+    "max_hard_negative_aliases_per_class": 1,
+    "evidence_types": [
+      "denoise_mse",
+      "denoise_ratio",
+      "cfg_response",
+      "negative_error",
+      "hardneg_negative_error",
+      "dec_margin",
+      "dec_ratio",
+      "dec_cfg_margin",
+      "spatial_contrast"
+    ],
+    "spatial_pool_temperature": 0.35,
+    "crop_scales": [
+      1.0
+    ],
+    "crop_positions": [
+      "center"
+    ],
+    "crop_aggregate": "stack",
+    "score_class_group": "all",
+    "score_class_indices": null,
+    "guided_crop": {
+      "enabled": false,
+      "baseline_checkpoint": "runs/nus_scene_harmony_60_48_v1_20261126/visual/checkpoints/baseline.pt",
+      "scales": [
+        0.55,
+        0.85
+      ],
+      "top_k": 1,
+      "aggregate": "stack",
+      "include_global": false
+    },
+    "normalization_train_run": "runs/nus_scene_harmony_60_48_v1_20261126/scalar_train"
+  }
+}
