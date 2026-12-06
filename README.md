@@ -35,7 +35,7 @@ Install PyTorch appropriate to your CUDA environment, then `pip install -r requi
 
 Cached head fit: `python scripts/reproduce_cached_head.py --calibration CALIBRATION.pt --evaluation EVALUATION.pt --output runs/replay --seed 42`. See `docs/reproduction.md` for the schema and boundaries.
 
-This private research release has not yet been independently reproduced end-to-end on a fresh machine. Repository visibility must be changed to public before unrestricted paper readers can access the URL. No open-source license is asserted for author code pending the author's license choice; upstream notices remain applicable.
+This repository is public. The archived implementation has not yet been independently reproduced end-to-end on a fresh machine. No open-source license is asserted for author code pending the author's license choice; upstream notices remain applicable.
 
 CLIP cached-feature probe: `python scripts/fit_clip_probe.py --data clip_features.npz --output runs/clip_probe`. The NPZ schema is in the command help. Use normalized frozen global512 CLIP features with the archived fit/held/test split; this port is not yet certified numerically identical to the historical driver.
 
